@@ -1,0 +1,19 @@
+LR Avg F1-macro:  0.6906
+SVM Avg F1-macro: 0.5922
+
+Final Test F1-macro: 0.6883606590457301
+
+Classification Report:
+                      precision    recall  f1-score   support
+
+             Anxiety       0.77      0.78      0.77       778
+             Bipolar       0.69      0.78      0.73       575
+          Depression       0.79      0.59      0.67      3081
+              Normal       0.88      0.91      0.89      3270
+Personality disorder       0.41      0.77      0.53       240
+              Stress       0.46      0.65      0.54       534
+            Suicidal       0.65      0.71      0.68      2131
+
+            accuracy                           0.74     10609
+           macro avg       0.66      0.74      0.69     10609
+        weighted avg       0.76      0.74      0.74     10609
